@@ -1,0 +1,15 @@
+{
+  $schema: 'https://docs.renovatebot.com/renovate-schema.json',
+  extends: ['config:recommended'],
+  major: { labels: ['update-major'] },
+  minor: { labels: ['update-minor'] },
+  patch: { labels: ['update-patch'] },
+  packageRules: [
+    {
+      matchUpdateTypes: ['minor', 'patch'],
+      automerge: true,
+      automergeType: 'pr',
+      automergeStrategy: 'squash',
+    },
+  ],
+}
